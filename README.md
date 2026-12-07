@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg">
-  <img src="assets/masthead-light.svg" alt="Anklesh Rawat. Investment research and strategy, built as running code." width="100%">
+  <img src="assets/masthead-light.svg" alt="Anklesh Rawat. Strategy and investment research, built from public data as running code." width="100%">
 </picture>
 
 <p align="center">
@@ -11,7 +11,20 @@
   <a href="https://portfolio-five-rouge-90.vercel.app"><img src="assets/icons/globe.svg" width="16" height="16" alt=""> Portfolio</a>
 </p>
 
-Each project in the tables below ships as a repo with a Python pipeline, tests and a live site that GitHub Actions refreshes from public sources, including the ones where the answer came back no.
+Strategy cases first, then the repos behind the numbers: each project ships as a repo with a Python pipeline, tests and a live site that GitHub Actions refreshes from public sources, including the ones where the answer came back no.
+
+### 🗂️ Strategy cases
+
+Independent cases built from public data, each ending in a recommendation with the numbers behind it.
+
+| Case | The call | PDF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
+| :-- | :-- | :-- |
+| [Vyapar Money Trail](https://portfolio-five-rouge-90.vercel.app/research/vyapar-money-trail)<br><sub>Product proposal</sub> | A dead nil-rental PoS still bills ₹705.64 a month. Add an "Is your PoS down?" card that pauses fees once a repair runs past SLA | [![Deck PDF](assets/pills/deck.svg)](https://portfolio-five-rouge-90.vercel.app/research/vyapar-money-trail.pdf)<br><sub>19 pp</sub> |
+| [Sun Pharma network review](https://portfolio-five-rouge-90.vercel.app/research/sun-pharma-network-review) | Optimise, don't shrink, the US generics network before the tariff: $455M NPV for optimise plus contract manufacturing, $88M for onshoring now | [![Deck PDF](assets/pills/deck.svg)](https://portfolio-five-rouge-90.vercel.app/research/sun-pharma-network-review.pdf)<br><sub>24 pp</sub> |
+| [PB Fintech commission caps](https://portfolio-five-rouge-90.vercel.app/research/pb-fintech-commission-caps) | The draft IRDAI caps take about 36% of core insurance revenue, and cost cuts alone only get back to break-even | [![Deck PDF](assets/pills/deck.svg)](https://portfolio-five-rouge-90.vercel.app/research/pb-fintech-commission-caps.pdf)<br><sub>26 pp</sub> |
+| [Britannia price pack architecture](https://portfolio-five-rouge-90.vercel.app/research/britannia-price-pack-architecture) | Hold every ₹5 and ₹10 MRP and move grams on parity packs: gross margin 40.1%, against 37.8% with no new round | [![Deck PDF](assets/pills/deck.svg)](https://portfolio-five-rouge-90.vercel.app/research/britannia-price-pack-architecture.pdf)<br><sub>15 pp</sub> |
+| [Cipla point of care diagnostics](https://portfolio-five-rouge-90.vercel.app/research/cipla-point-of-care-diagnostics) | Build on prescriber reach: ₹615 Cr FY32 revenue at a 19% margin on labelled assumptions, starting with a 50 clinic pilot | [![Deck PDF](assets/pills/deck.svg)](https://portfolio-five-rouge-90.vercel.app/research/cipla-point-of-care-diagnostics.pdf)<br><sub>5 pp</sub> |
+| [Maha Navonmesh](https://portfolio-five-rouge-90.vercel.app/research/maha-navonmesh-tgc-2026)<br><sub>Public policy</sub> | Maharashtra earmarks about ₹2,920 Cr a year for innovation, 234 times the ₹12.5 Cr cap on pilot orders. One pipeline, six levers, no new agency | [![Deck PDF](assets/pills/deck.svg)](https://portfolio-five-rouge-90.vercel.app/research/maha-navonmesh-tgc-2026.pdf)<br><sub>53 pp</sub> |
 
 ### 🏦 Banking and credit
 
@@ -38,14 +51,13 @@ Each project in the tables below ships as a repo with a Python pipeline, tests a
 | [Ground Truth: data centres](https://github.com/DogInfantry/datacentre-announced-vs-delivered) | About 619 MW is live of the 10.6 GW announced, read from filings | [![Live site](assets/pills/live.svg)](https://datacenter-capacity-audit.vercel.app) |
 | [Sustainable finance transition](https://github.com/DogInfantry/sustainable-finance-india-transition) | Green bonds, SEBI and RBI frameworks, and transition finance for hard-to-abate sectors | [![Live site](assets/pills/live.svg)](https://sustainable-finance-india-transitio.vercel.app) |
 
-### 🗂️ Case decks and notes
+### 📑 Research notes
 
-Documents rather than code: a brief or a question, an answer and the numbers behind it.
+Equity and markets notes: a rating or a call, and the event that would change it.
 
-| Document | What it says | PDF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
+| Note | What it says | PDF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- |
-| [Maha Navonmesh](https://portfolio-five-rouge-90.vercel.app/research/maha-navonmesh-tgc-2026) | One pipeline to test, buy and scale deep tech. Maharashtra earmarks about ₹2,920 Cr a year; ₹12.5 Cr reaches startups as pilot orders | [![Deck PDF](assets/pills/deck.svg)](https://portfolio-five-rouge-90.vercel.app/research/maha-navonmesh-tgc-2026.pdf)<br><sub>30 pp</sub> |
-| [Cipla point of care diagnostics](https://portfolio-five-rouge-90.vercel.app/research/cipla-point-of-care-diagnostics) | Build on prescriber reach: ₹615 Cr FY32 revenue at a 19% margin on labelled assumptions, starting with a 50 clinic pilot | [![Deck PDF](assets/pills/deck.svg)](https://portfolio-five-rouge-90.vercel.app/research/cipla-point-of-care-diagnostics.pdf)<br><sub>5 pp</sub> |
+| [Bharti Airtel: initiation of coverage](https://portfolio-five-rouge-90.vercel.app/research/bharti-airtel-initiation)<br><sub>Independent equity research</sub> | HOLD, Rs 1,946 target: sum of the parts, with the price needing 9.5% a year India ARPU growth against 5.7% forecast | [![Read PDF](assets/pills/paper.svg)](https://portfolio-five-rouge-90.vercel.app/research/bharti-airtel-initiation.pdf)<br><sub>15 pp</sub> |
 | [NephroPlus: initiation of coverage](https://portfolio-five-rouge-90.vercel.app/research/nephroplus-initiation)<br><sub>Independent equity research</sub> | HOLD, Rs 605 target: India's largest dialysis chain, on a growth stock's multiple and prices the government sets | [![Read PDF](assets/pills/paper.svg)](https://portfolio-five-rouge-90.vercel.app/research/nephroplus-initiation.pdf)<br><sub>15 pp</sub> |
 | [India Markets Monthly, October 2026](https://portfolio-five-rouge-90.vercel.app/research/india-markets-monthly-oct-2026)<br><sub>Illustrative work sample</sub> | Bonds have stopped hedging equities: Nifty and G-sec return correlation went from 0.07 in 2025 to 0.45 in 2026 | [![Deck PDF](assets/pills/deck.svg)](https://portfolio-five-rouge-90.vercel.app/research/india-markets-monthly-oct-2026.pdf)<br><sub>14 pp</sub> |
 
@@ -54,17 +66,10 @@ Documents rather than code: a brief or a question, an answer and the numbers beh
 - **[Consulting skill for Claude](https://github.com/DogInfantry/claude-skill-management-consultant-B1)** ★ 158. One `SKILL.md` that gives an LLM a consultant's structure (hypothesis first, MECE, pyramid principle), packaged for Claude, Codex, Gemini, Copilot and Ollama.
 - **How the repos above are built.** Mostly agent-assisted, with a `CLAUDE.md` in the repo setting the rules the coding agent works to, and GitHub Actions that refresh the data and check it before anything publishes.
 
-### 📄 Papers and research notes
-
-**Working papers**
+### 📄 Working papers
 
 - [Regulating the Retail Options Boom](https://papers.ssrn.com/abstract=7135161). SSRN working paper on what SEBI's 2024–25 index-derivatives curbs did to retail participation. [![Read](assets/pills/paper.svg)](https://papers.ssrn.com/abstract=7135161)
 - [Awareness Without Uptake](https://papers.ssrn.com/abstract=7239538). SSRN working paper on why rural households who know about a benefit still do not receive it. [![Read](assets/pills/paper.svg)](https://papers.ssrn.com/abstract=7239538)
-
-**Equity research**
-
-- [Bharti Airtel: initiation of coverage](https://portfolio-five-rouge-90.vercel.app/research/bharti-airtel-initiation). Sum-of-the-parts valuation, HOLD, with the event that would change the rating set out in advance. [![Read](assets/pills/paper.svg)](https://portfolio-five-rouge-90.vercel.app/research/bharti-airtel-initiation.pdf)
-
 ### 🛠️ Toolkit
 
 <p align="center">

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" width="880" height="200" role="img" aria-labelledby="t d">
   <title id="t">Anklesh Rawat</title>
-  <desc id="d">Research note masthead: Anklesh Rawat. Investment research and strategy, built as running code. MBA, IIM Bodh Gaya.</desc>
+  <desc id="d">Research note masthead: Anklesh Rawat. Strategy and investment research, built from public data as running code. MBA, IIM Bodh Gaya.</desc>
   <g fill="#e6edf3" font-family="Georgia, 'Times New Roman', Times, serif">
     <rect x="0" y="6" width="880" height="2"/>
     <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.6" fill="#9198a1">
@@ -8,7 +8,7 @@
       <text x="880" y="30" text-anchor="end">INDIA  ·  OPEN DATA  ·  CODE</text>
     </g>
     <text x="0" y="96" font-size="50" letter-spacing="-0.5">Anklesh Rawat</text>
-    <text x="1" y="130" font-size="20" font-style="italic" fill="#9198a1">Investment research and strategy, built as running code.</text>
+    <text x="1" y="130" font-size="20" font-style="italic" fill="#9198a1">Strategy and investment research, built from public data as running code.</text>
     <g font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="13" fill="#F0997B">
       <text x="686" y="62" xml:space="preserve">         .-.</text>
       <text x="686" y="78" xml:space="preserve">    .-._/   \</text>
